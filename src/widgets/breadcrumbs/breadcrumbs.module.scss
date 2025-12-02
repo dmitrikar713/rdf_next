@@ -1,0 +1,22 @@
+@use "styles" as *;
+.root {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 6px;
+  align-items: center;
+}
+.separator {
+}
+.breadcrumb {
+  //   &[data-active] {
+  //   }font-family: Onest;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+  color: $black50;
+  &[aria-disabled="true"] {
+    color: $black100;
+  }
+}

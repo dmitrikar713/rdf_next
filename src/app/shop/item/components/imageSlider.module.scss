@@ -1,0 +1,63 @@
+@use "styles" as *;
+
+.wrapper {
+  // height: 408px;
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 12px;
+  margin-top: 48px;
+}
+
+.imgContainer {
+  height: 408px;
+  width: 408px;
+  object-fit: contain;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  img {
+    object-fit: contain;
+    height: 100%;
+    width: 100%;
+  }
+
+  @include respond(950) {
+    display: none;
+  }
+}
+.controls {
+  padding: 0;
+  margin-top: -48px;
+  height: calc(100% + 96px);
+}
+.container {
+  flex-flow: column nowrap;
+  height: 408px;
+  gap: 12px;
+}
+.slide {
+  height: 96px;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.control {
+  background-color: none !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+.desktopTablet {
+  @include respond(950) {
+    display: none;
+  }
+}
+
+.list {
+  padding: 20px 40px 60px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: flex-start;
+  // min-width: 300px;
+  // min-width: 300px;
+  // max-width: 300px;
+}

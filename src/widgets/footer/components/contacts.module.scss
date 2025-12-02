@@ -1,0 +1,23 @@
+@use "styles" as *;
+
+.Contacts {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 16px;
+  width: 300px;
+
+  &Phone {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+  }
+  &Icons {
+    display: flex;
+    gap: 16px;
+  }
+  &Icon {
+    height: 40px;
+    width: 40px;
+    background-color: grey;
+  }
+}

@@ -1,0 +1,26 @@
+@use "styles" as *;
+.container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 0 1px 1px;
+  gap: 1px;
+  background-color: $black15;
+  // @include respond(tablet) {
+  //   grid-template-columns: repeat(2, 1fr);
+  // }
+  @include respond(600) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.section {
+  @include respond(tablet) {
+    > div {
+      padding: 0;
+    }
+  }
+  @include respond(mobile) {
+    > div {
+      padding: 0;
+    }
+  }
+}

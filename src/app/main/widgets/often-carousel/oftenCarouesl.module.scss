@@ -1,0 +1,27 @@
+@use "styles" as *;
+.wrapper {
+  @include section;
+}
+.carouselWrapper {
+  max-width: $desktop;
+  background-color: $black50;
+  padding: 1px;
+}
+.section {
+  @include respond(tablet) {
+    > div {
+      padding: 0;
+    }
+    h2 {
+      margin-left: 40px;
+    }
+  }
+  @include respond(mobile) {
+    > div {
+      padding: 0;
+    }
+    h2 {
+      margin-left: 20px;
+    }
+  }
+}

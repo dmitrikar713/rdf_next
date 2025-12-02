@@ -1,0 +1,38 @@
+.container {
+  flex: 1;
+  .number {
+    position: relative;
+    border-radius: 50%;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a9cd18;
+    color: white;
+    font-family: Onest;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 155%;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  .title {
+    font-family: Onest;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 120%;
+    letter-spacing: 0px;
+    margin-bottom: 8px;
+    color: #2f2f2f;
+  }
+  .text {
+    font-family: Onest;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+  }
+}

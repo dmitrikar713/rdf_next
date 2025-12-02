@@ -1,0 +1,26 @@
+$black100: #2f2f2f;
+$black85: rgba($black100, 0.85);
+$black75: rgba($black100, 0.75);
+$black50: rgba($black100, 0.5);
+$black15: rgba($black100, 0.15);
+$black10: rgba($black100, 0.1);
+$black5: rgba($black100, 0.5);
+
+$white100: #ffffff;
+$white80: rgba($white100, 0.8);
+$white50: rgba($white100, 0.5);
+$white25: rgba($white100, 0.25);
+
+$error: #f22727;
+$warning: #ffa82e;
+$success: #75b224;
+$link: #2ac4f2;
+
+$green: #a9cd18;
+
+.black50 {
+  color: $black50;
+}
+.black75 {
+  color: $black75;
+}

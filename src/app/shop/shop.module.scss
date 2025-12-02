@@ -1,0 +1,115 @@
+@use "styles" as *;
+.page {
+  min-height: 100%;
+}
+
+.container {
+  display: flex;
+  flex-flow: row nowrap;
+  height: fit-content;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.desktopTop {
+  display: flex;
+  flex-flow: row no;
+  margin-left: 320px;
+  justify-content: space-between;
+  align-items: center;
+  h1 {
+    font-family: Onest;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+  }
+  &Section {
+    margin-top: 30px;
+    margin-bottom: 40px;
+    @include respond(800px) {
+      margin-bottom: 10px;
+    }
+  }
+  @include respond(870px) {
+    margin-left: 0;
+  }
+  @include respond(800px) {
+    width: 100%;
+    margin-left: 0;
+    h1 {
+      display: none;
+    }
+  }
+}
+
+.sortAndFilter {
+  display: flex;
+  flex-flow: row nowrap;
+  justify-content: space-between;
+
+  .filterButton {
+    display: flex;
+    flex-flow: row nowrap;
+    align-items: center;
+    display: none;
+    cursor: pointer;
+  }
+  @include respond(800px) {
+    width: 100%;
+    .filterButton {
+      display: flex;
+      gap: 5px;
+    }
+  }
+}
+
+.modal {
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  z-index: 9999;
+
+  display: none;
+  @include respond(800px) {
+    display: flex;
+  }
+  &Bg {
+    flex: 1;
+    background-color: rgba(0, 0, 0, 0.194);
+  }
+  &Container {
+    background-color: #fff;
+    width: 510px;
+    display: flex;
+    flex-flow: column wrap;
+    gap: 24px;
+    align-items: stretch;
+    padding: 34px 20px 32px 24px;
+    .closeButtonWrapper {
+      display: flex;
+      justify-content: flex-end;
+    }
+  }
+  &CrossWrapper {
+    display: flex;
+    align-items: flex-end;
+  }
+  &Links {
+    display: flex;
+    flex-flow: column wrap;
+    flex: 1;
+  }
+  &Stretcher {
+    flex: 1;
+  }
+}
+.filtersGridSection {
+  @include respond(800px) {
+    > div {
+      padding: 0 !important;
+    }
+  }
+}

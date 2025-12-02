@@ -1,0 +1,78 @@
+@use "styles" as *;
+.inputLabel {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 155%;
+  letter-spacing: 0%;
+
+  b {
+    color: red;
+  }
+}
+.inputs {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 16px;
+}
+.container {
+  h2 {
+    font-family: Onest;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-bottom: 20px;
+  }
+  padding: 20px 16px;
+  border: 1px solid $black15;
+
+  @include respond(tablet) {
+    margin-bottom: 0;
+    border-bottom: 0;
+    width: 100%;
+  }
+  @include respond(mobile) {
+    margin-bottom: 0;
+    border-bottom: 0;
+    width: 100%;
+  }
+}
+
+.singleInput {
+}
+
+.divider {
+  width: 100%;
+  height: 1px;
+  background-color: $black15;
+  display: block;
+  margin: 24px 0;
+}
+
+.delivery {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 20px;
+  h2 {
+    font-family: Onest;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    margin-bottom: 0;
+  }
+}
+.radioGroup {
+  display: flex;
+  flex-flow: column wrap;
+  gap: 16px;
+}
+.inputs2 {
+  margin-top: 24px;
+  display: flex;
+  flex-flow: column wrap;
+  gap: 16px;
+}

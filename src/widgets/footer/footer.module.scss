@@ -1,0 +1,53 @@
+@use "styles" as *;
+
+.Footer {
+  background-color: $white100;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 80px;
+  padding: 40px 0 24px;
+  @include respond(mobile) {
+    gap: 28px;
+  }
+  &Section {
+    border-top: 1px solid $black15;
+  }
+
+  .ContactsInfoDesktop {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+
+    max-width: $tablet;
+    justify-content: space-between;
+
+    @include respond(tablet) {
+      display: none;
+    }
+    @include respond(mobile) {
+      display: none;
+    }
+  }
+}
+
+.ContactsInfoMini {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  @include respond(desktop) {
+    display: none;
+  }
+}
+
+.ContactsWrapper,
+.AdressInfoWrapper {
+  @include respond(tablet) {
+    display: none;
+  }
+  @include respond(mobile) {
+    display: none;
+  }
+}

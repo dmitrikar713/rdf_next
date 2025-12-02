@@ -1,0 +1,30 @@
+@use "styles" as *;
+
+.container {
+  display: flex;
+  align-items: stretch;
+  flex-flow: column nowrap;
+  gap: 20px;
+  h4 {
+    font-family: Onest;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+    width: 120px;
+  }
+}
+
+.singleAttr {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  .list {
+    display: flex;
+    gap: 16px;
+    flex-flow: row wrap;
+  }
+}

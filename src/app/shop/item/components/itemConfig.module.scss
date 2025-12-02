@@ -1,0 +1,54 @@
+@use "styles" as *;
+
+.container {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 80px;
+  @include respond(tablet) {
+    gap: 25px;
+    flex-flow: column;
+  }
+}
+.price {
+  font-family: Onest;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 18px;
+  line-height: 140%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+
+  &Container {
+    padding: 24px 20px;
+    border: 1px solid $black15;
+    display: flex;
+    align-items: stretch;
+    gap: 24px;
+    flex-flow: column wrap;
+    min-width: 315px;
+  }
+}
+
+.variations {
+  margin-top: 24px;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 20px;
+}
+
+.left {
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: flex-start;
+  .title {
+    margin-top: 12px;
+    font-family: Onest;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 18px;
+    leading-trim: NONE;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: bottom;
+  }
+}

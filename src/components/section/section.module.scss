@@ -1,0 +1,39 @@
+@use "styles" as *;
+
+.container {
+  width: 100%;
+  // flex: 1;
+  max-width: $desktop;
+  @include container;
+}
+.section {
+  width: 100%;
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: center;
+  @include section;
+}
+.title {
+  font-family: Onest;
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 130%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+  color: #2f2f2f;
+  @include respond(mobile) {
+    font-size: 22px;
+  }
+}
+
+.noMT {
+  margin-top: 0 !important;
+}
+.noMB {
+  margin-bottom: 0 !important;
+}
+.noPadding {
+  padding: 0 !important;
+}

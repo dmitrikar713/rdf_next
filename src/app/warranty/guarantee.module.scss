@@ -1,0 +1,39 @@
+@use "styles" as *;
+
+// .page {
+// }
+
+.title {
+  font-family: Onest;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: $black100;
+  margin-top: 50px;
+  color: #1f1e21;
+  margin-bottom: 40px;
+}
+
+.ourG {
+  font-family: Onest;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.bullets {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 32px;
+  @include respond(mobile) {
+    gap: 16px;
+    flex-flow: column wrap;
+  }
+
+  li {
+    margin-left: 30px;
+  }
+}

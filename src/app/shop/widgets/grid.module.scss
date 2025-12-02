@@ -1,0 +1,28 @@
+@use "styles" as *;
+
+.grid {
+  flex: 1;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: -1px;
+
+  @include respond(tablet) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @include respond(mobile) {
+    grid-template-columns: 1fr 1fr;
+  }
+  @include respond(360px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wrapper {
+  display: flex;
+  flex-flow: column nowrap;
+  flex: 1;
+  align-items: flex-start;
+  height: fit-content;
+}

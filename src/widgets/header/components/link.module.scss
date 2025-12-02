@@ -1,0 +1,13 @@
+@use "styles" as *;
+
+.link {
+  color: red;
+  padding: 8px 14px 8px 8px;
+  .inner {
+    color: $black100;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+  }
+}

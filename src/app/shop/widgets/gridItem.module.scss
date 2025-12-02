@@ -1,0 +1,151 @@
+@use "styles" as *;
+.wrapper {
+  position: relative;
+  height: auto;
+  background-color: #fff;
+  border: 1px solid $black15;
+  min-height: 310px;
+  cursor: pointer;
+
+  .container {
+    width: 100%;
+    height: 100%;
+
+    left: 0;
+    top: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 0 24px 24px 24px;
+    gap: 18px;
+    background-color: #fff;
+    .img {
+      max-width: 100%;
+      height: 150px;
+      object-fit: contain;
+      &Container {
+        width: 100%;
+        object-fit: contain;
+        display: flex;
+        justify-content: center;
+      }
+    }
+    @include respond(430) {
+      padding: 0 10px 10px 10px;
+    }
+  }
+
+  .buttons {
+    display: none;
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: flex-start;
+  }
+  .prices {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .title {
+    color: $black100;
+    font-family: Onest;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: bottom;
+    margin-bottom: 12px;
+  }
+  .price {
+    &Current {
+      font-family: Onest;
+      font-weight: 700;
+      font-size: 18px;
+      line-height: 140%;
+      letter-spacing: 0px;
+      vertical-align: middle;
+    }
+    &Old {
+      color: $black75;
+      font-family: Onest;
+      font-weight: 400;
+      font-size: 14px;
+      line-height: 140%;
+      letter-spacing: 0px;
+      vertical-align: middle;
+      text-decoration: line-through;
+    }
+  }
+
+  .tags {
+    display: flex;
+    border-radius: 0 0 4px 4px;
+    overflow: hidden;
+    &Wrapper {
+      display: flex;
+      justify-content: center;
+      height: 26px;
+      min-height: 26px;
+    }
+    .new {
+      background-color: $success;
+      padding: 7px 5px;
+      font-family: Onest;
+      font-weight: 500;
+      font-size: 10px;
+      line-height: 110.00000000000001%;
+      letter-spacing: 0px;
+      text-align: center;
+      vertical-align: middle;
+      color: white;
+    }
+    .discount {
+      color: white;
+      background-color: $error;
+      padding: 7px 5px;
+      font-family: Onest;
+      font-weight: 500;
+      font-size: 10px;
+      line-height: 110.00000000000001%;
+      letter-spacing: 0px;
+      text-align: center;
+      vertical-align: middle;
+    }
+  }
+
+  &:hover {
+    border: none;
+    .buttons {
+      display: flex;
+      flex-flow: column nowrap;
+      justify-self: flex-end;
+    }
+    .container {
+      position: absolute;
+      height: auto;
+      z-index: 999;
+      box-shadow: 0px 0px 14px 4px #0000001a;
+      border: 1px solid $black15;
+      z-index: 20;
+
+      .brands {
+        display: flex;
+      }
+    }
+  }
+  @media (pointer: coarse) {
+    .buttons {
+      justify-self: flex-end;
+      display: flex;
+      flex-flow: column nowrap;
+    }
+    &:hover {
+      .container {
+        position: relative;
+      }
+    }
+  }
+}

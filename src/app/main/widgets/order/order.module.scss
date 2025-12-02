@@ -1,0 +1,114 @@
+@use "styles" as *;
+.orderDesktop {
+  display: flex;
+  flex-flow: row nowrap;
+  gap: 32px;
+  padding: 50px 0 100px;
+  @include respond(650) {
+    display: none;
+  }
+}
+.grey {
+  background-color: #fafafa;
+  margin-top: 20px;
+  @include respond(tablet) {
+    margin-top: 20px;
+  }
+}
+
+.tab {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 120%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  text-align: left;
+  color: $black75;
+  justify-self: start;
+  justify-content: flex-start;
+  padding-left: 0;
+  min-width: 100%;
+  max-width: 100%;
+  width: 100%;
+
+  &Label {
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    text-align: start;
+    justify-content: flex-start;
+    text-align: left;
+    white-space: wrap;
+    min-width: 100%;
+    max-width: 100%;
+    width: 100%;
+  }
+
+  &[data-active] {
+    color: #a9cd18;
+    width: 100%;
+  }
+}
+.list {
+  padding: 20px 40px 60px;
+  display: flex;
+  flex-flow: column nowrap;
+  align-items: flex-start;
+  min-width: 300px;
+  min-width: 300px;
+  max-width: 300px;
+}
+
+.tabsContent {
+  display: flex;
+  padding: 20px 50px 60px;
+  flex-flow: column nowrap;
+  img {
+    height: 36px;
+    width: 36px;
+    margin-bottom: 20px;
+  }
+  h4 {
+    margin-bottom: 12px;
+    font-family: Onest;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 120%;
+    color: $black100;
+    letter-spacing: 0px;
+    vertical-align: middle;
+  }
+  div {
+    color: $black100;
+    font-family: Onest;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+  }
+}
+
+.bonusesContent {
+  padding: 16px;
+}
+
+.indicator {
+  width: 6px;
+  height: 6px;
+  transition: width 250ms ease;
+  background-color: #2f2f2f26;
+
+  &[data-active] {
+    width: 16px;
+    background-color: #a9cd18;
+  }
+}
+
+.orderCarousel {
+  margin-top: 50px;
+  display: none;
+  @include respond(650) {
+    display: block;
+  }
+}

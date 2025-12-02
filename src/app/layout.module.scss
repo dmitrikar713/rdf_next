@@ -1,0 +1,13 @@
+.appWrapper {
+  display: flex;
+  flex-flow: column wrap;
+  height: 100%;
+  min-height: 100dvh;
+  width: 100%;
+}
+
+.content {
+  flex: 1;
+  width: 100%;
+  display: flex;
+}
